@@ -265,7 +265,8 @@ const COMPRAS_REALIZADAS = [
   // del colorway) -- estrellas de 1 a 5 y un comentario corto tipo testimonio.
   // { modelo: "Stan Smith", marca: "Adidas", fotos: ["images/compra-01.jpg"], resena: { estrellas: 5, texto: "100% original, llego a tiempo" }, fecha: "2026-10-28" },
   { modelo: "Samba OG", marca: "Adidas", fotos: ["images/compras/1.jpg", "images/compras/4.jpg"], resena: { estrellas: 5, texto: "Llegaron identicas a la foto, me encantaron. Excelente atencion y rapidez. Son como las de Bryan Ruiz." } },
-  { modelo: "Pure Chill", marca: "Adidas", fotos: ["images/compras/2.jpg", "images/compras/3.jpg"], resena: { estrellas: 5, texto: "Super comodas, perfectas para descanso." } },
+  { modelo: "Pure Chill (Amarillo/Negro)", marca: "Adidas", fotos: ["images/compras/2.jpg", "images/compras/3.jpg"], resena: { estrellas: 5, texto: "Super comodas, perfectas para descanso." } },
+  { modelo: "Pure Chill (Negro/Blanco)", marca: "Adidas", fotos: ["images/compras/15.jpg", "images/compras/16.jpg"], resena: { estrellas: 5, texto: "Aprobadas por Chayanne" } },
   { modelo: "Gazelle Bold (Crema/Beige)", marca: "Adidas", fotos: ["images/compras/5.jpg", "images/compras/7.jpg"], resena: { estrellas: 5, texto: "Calidad buenisima, se notan originales desde que las saque de la caja." } },
   { modelo: "Gazelle Bold (Blanco/Negro)", marca: "Adidas", fotos: ["images/compras/6.jpg", "images/compras/8.jpg"], resena: { estrellas: 5, texto: "Pedido rapidisimo y en perfecto estado, totalmente recomendado." } },
   { modelo: "Adizero Prime SP", marca: "Adidas", fotos: ["images/compras/9.jpg", "images/compras/10.jpg"], resena: { estrellas: 5, texto: "Excelente servicio, el par llego impecable y a tiempo." } },
